@@ -6,46 +6,67 @@
 <title>Política de privacidad · Noticias en Datos</title>
 <style>
   body { margin: 0; background: #EDE6D5; color: #1D2433; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
   h1 { font-size: 1.9em; }
+  h2 { font-size: 1.25em; margin-top: 1.8em; }
   a { color: #2F5DA8; }
+  .yt { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 2px solid #1D2433; border-radius: 10px; padding: 8px 14px; font-weight: 700; }
+  .yt span { display: inline-block; background: #FF0000; color: #fff; border-radius: 6px; padding: 0 9px; font-size: 0.9em; }
 </style>
 </head>
 <body>
 <main>
   <h1>Política de privacidad</h1>
   <p>Última actualización: 1 de diciembre de 2026.</p>
+  <p class="yt"><span>&#9654;</span> Esta aplicación usa los Servicios de API de YouTube</p>
 
-  <h2>Qué es esta aplicación</h2>
-  <p>"Noticias en Datos – subidas" es una herramienta interna del canal Noticias en Datos. Solo la usa el propio
-     canal para subir, programar y gestionar sus vídeos en su cuenta de YouTube mediante los servicios de API de
-     YouTube (YouTube API Services).</p>
+  <h2>1. Qué es esta aplicación</h2>
+  <p>"Noticias en Datos – subidas" (en adelante, "la aplicación") es una herramienta interna de escritorio del canal de
+     YouTube Noticias en Datos (@NoticiasEnDatos). Solo la usa el titular del canal, desde su propio ordenador, para
+     subir, programar y gestionar los vídeos de su propio canal.</p>
 
-  <h2>Qué datos usa</h2>
+  <h2>2. Uso de los Servicios de API de YouTube</h2>
+  <p>La aplicación usa los <strong>Servicios de API de YouTube</strong> (YouTube Data API v3). Al usar la aplicación,
+     aceptas quedar vinculado por las
+     <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a>. El tratamiento de los datos por
+     parte de Google se rige por la
+     <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>
+     (https://policies.google.com/privacy).</p>
+
+  <h2>3. Qué información se accede, recoge, guarda y usa</h2>
   <ul>
-    <li>Acceso, autorizado mediante OAuth de Google, a la cuenta de YouTube del propio canal, para subir vídeos y
-        editar su título, descripción, miniatura y fecha de publicación.</li>
-    <li>No accede a datos de otras personas ni de otros canales, ni recoge datos de los espectadores.</li>
+    <li><strong>Accede</strong>, con la autorización OAuth 2.0 del titular, a su propio canal de YouTube: datos básicos
+        del canal (nombre e ID, para comprobar que es la cuenta correcta) y sus propios vídeos (título, descripción,
+        miniatura, estado de publicación y listas de reproducción).</li>
+    <li><strong>Guarda</strong> en el ordenador del titular: el token de acceso OAuth y un registro de las subidas
+        (fecha, ID del vídeo en YouTube y estado de publicación).</li>
+    <li><strong>No recoge</strong> datos de otras personas, de otros canales ni de los espectadores, y no guarda datos
+        de la API más allá de ese registro de subidas.</li>
   </ul>
 
-  <h2>Cómo se guardan</h2>
-  <p>Los tokens de acceso se guardan solo en el ordenador del titular del canal. No se envían a ningún servidor
-     propio ni de terceros, no se venden y no se comparten con nadie.</p>
+  <h2>4. Cómo se usa y se comparte la información</h2>
+  <p>La información solo se usa para subir los vídeos del propio canal y programar su publicación. No se comparte, ni se
+     vende, ni se cede a terceros, ni se envía a ningún servidor propio: todo queda en el ordenador del titular y en su
+     cuenta de YouTube. No se usa para publicidad ni para análisis.</p>
 
-  <h2>Servicios de Google</h2>
-  <p>Esta aplicación usa los servicios de API de YouTube. Al usarla se aplican las
-     <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a> y la
-     <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+  <h2>5. Cookies y almacenamiento en el dispositivo</h2>
+  <p>La aplicación no usa cookies ni identificadores de dispositivo. Lo único que guarda en el dispositivo del titular
+     es el token OAuth y el registro de subidas descritos arriba. Esta web tampoco usa cookies.</p>
 
-  <h2>Cómo retirar el acceso</h2>
-  <p>El acceso se puede revocar en cualquier momento desde
-     <a href="https://myaccount.google.com/permissions">la página de permisos de la cuenta de Google</a>.
-     Al revocarlo, los tokens guardados dejan de funcionar.</p>
+  <h2>6. Conservación, eliminación y cómo revocar el acceso</h2>
+  <ul>
+    <li>El acceso se puede revocar en cualquier momento desde la página de configuración de seguridad de Google:
+        <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</li>
+    <li>Al revocarlo, el token deja de funcionar y se borra del ordenador en un plazo máximo de 7 días. Los datos de
+        la API guardados (registro de subidas) se eliminan como máximo 30 días después de la revocación o cuando el
+        titular lo solicite.</li>
+    <li>Los datos obtenidos de la API no se conservan más de 30 días sin volver a consultarlos o actualizarlos.</li>
+  </ul>
 
-  <h2>Contacto</h2>
-  <p>noticiasendatos@gmail.com</p>
+  <h2>7. Contacto</h2>
+  <p>Para cualquier pregunta sobre esta política o para pedir que se eliminen datos: noticiasendatos@gmail.com</p>
 
-  <p><a href="index.html">Volver al inicio</a></p>
+  <p><a href="index.html">Volver al inicio</a> · <a href="condiciones.html">Condiciones del servicio</a></p>
 </main>
 </body>
 </html>
