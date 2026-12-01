@@ -21,9 +21,10 @@
   <p class="yt"><span>&#9654;</span> Esta aplicación usa los Servicios de API de YouTube</p>
 
   <h2>1. Qué es esta aplicación</h2>
-  <p>"Noticias en Datos – subidas" (en adelante, "la aplicación") es una herramienta interna de escritorio del canal de
-     YouTube Noticias en Datos (@NoticiasEnDatos). Solo la usa el titular del canal, desde su propio ordenador, para
-     subir, programar y gestionar los vídeos de su propio canal.</p>
+  <p>"Noticias en Datos – subidas" (en adelante, "la aplicación") es una herramienta interna de escritorio del canal
+     Noticias en Datos (@NoticiasEnDatos en YouTube, Instagram y TikTok). Solo la usa el titular del canal, desde su
+     propio ordenador, para subir, programar y gestionar los vídeos de sus propias cuentas. Los apartados 2 a 6
+     tratan de YouTube; el apartado 7, de Instagram y TikTok.</p>
 
   <h2>2. Uso de los Servicios de API de YouTube</h2>
   <p>La aplicación usa los <strong>Servicios de API de YouTube</strong> (YouTube Data API v3). Al usar la aplicación,
@@ -63,7 +64,30 @@
     <li>Los datos obtenidos de la API no se conservan más de 30 días sin volver a consultarlos o actualizarlos.</li>
   </ul>
 
-  <h2>7. Contacto</h2>
+  <h2>7. Instagram y TikTok</h2>
+  <ul>
+    <li><strong>Instagram</strong> (API de Instagram de Meta, con inicio de sesión de Instagram): con la autorización
+        del titular, la aplicación lee los datos básicos de la cuenta profesional del canal (nombre de usuario e ID,
+        para comprobar que es la cuenta correcta) y publica en ella sus propios Reels con su texto
+        (permisos <code>instagram_business_basic</code> e <code>instagram_business_content_publish</code>). El
+        tratamiento por parte de Meta se rige por la
+        <a href="https://privacycenter.instagram.com/policy">Política de privacidad de Instagram</a>.</li>
+    <li><strong>TikTok</strong> (Login Kit y Content Posting API): con la autorización del titular, la aplicación lee
+        los datos básicos de la cuenta del canal (nombre visible e identificador) y sube sus propios vídeos a la
+        bandeja de borradores de TikTok o los publica con el texto y la privacidad que elige el titular
+        (permisos <code>user.info.basic</code>, <code>video.upload</code> y <code>video.publish</code>). El
+        tratamiento por parte de TikTok se rige por su
+        <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/es">Política de privacidad</a>.</li>
+    <li>En el ordenador del titular solo se guardan los tokens de acceso de cada red y el registro de subidas (fecha,
+        red, identificador de la publicación). No se recogen datos de seguidores ni de otras cuentas, no se comparten
+        con terceros y no se usan para publicidad ni análisis.</li>
+    <li>El acceso se puede revocar en cualquier momento: en Instagram, en Configuración → Apps y sitios web; en
+        TikTok, en Ajustes y privacidad → Seguridad → Apps y servicios. Al revocarlo, los tokens dejan de funcionar
+        y se borran del ordenador en un plazo máximo de 7 días, y el registro de subidas como máximo en 30 días o
+        cuando el titular lo pida.</li>
+  </ul>
+
+  <h2>8. Contacto</h2>
   <p>Para cualquier pregunta sobre esta política o para pedir que se eliminen datos: noticiasendatos@gmail.com</p>
 
   <p><a href="index.html">Volver al inicio</a> · <a href="condiciones.html">Condiciones del servicio</a></p>
